@@ -1,0 +1,5 @@
+# Prefer UTF-8 for HTML/CSS/JS so punctuation does not render as mojibake (Apache only).
+AddDefaultCharset UTF-8
+<IfModule mod_mime.c>
+  AddCharset UTF-8 .html .htm .css .js .svg .xml .json
+</IfModule>

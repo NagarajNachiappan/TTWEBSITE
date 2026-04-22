@@ -170,7 +170,7 @@
         type.value +
         "\n\n" +
         msg.value.trim();
-      var subject = "Quote request — " + type.value;
+      var subject = "Quote request - " + type.value;
       window.location.href =
         "mailto:contact@thara-tech.com?subject=" +
         encodeURIComponent(subject) +

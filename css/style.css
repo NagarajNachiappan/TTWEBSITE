@@ -1,4 +1,4 @@
-/* TharaTech — futuristic marketing theme (surfaces matched to logo PNG #fefefe) */
+/* TharaTech - futuristic marketing theme (surfaces matched to logo PNG #fefefe) */
 :root {
   /* Matches opaque logo canvas / edge pixels (~254,255,254) */
   --logo-bg: #fefefe;
@@ -54,7 +54,7 @@ body {
   font-size: 1.05rem;
   line-height: 1.6;
   color: var(--text);
-  background: var(--bg-deep);
+  background-color: #F2F2F2;
   min-height: 100vh;
   overflow-x: hidden;
 }
@@ -155,6 +155,12 @@ main,
   justify-content: space-between;
   gap: 1.5rem;
   padding: 0.85rem 0;
+}
+
+.logo-bg {
+  background-color: #F2F2F2;
+  padding: 12px 16px;
+  border-radius: 10px;
 }
 
 .brand-logo {
@@ -474,7 +480,7 @@ main,
   }
 }
 
-/* Hero — editorial layout (scoped; rest of site keeps global .eyebrow / titles) */
+/* Hero - editorial layout (scoped; rest of site keeps global .eyebrow / titles) */
 .hero .hero-copy {
   position: relative;
   max-width: 38rem;
@@ -1198,7 +1204,7 @@ main,
   }
 }
 
-/* Inner pages (Mind Computing–style IA) */
+/* Inner pages (Mind Computing-style IA) */
 .page-main {
   padding-bottom: clamp(3rem, 8vw, 5rem);
 }
