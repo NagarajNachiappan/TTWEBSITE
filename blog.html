@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="TharaTech blog — engineering notes on APIs, AI, ML, and security." />
+  <meta name="theme-color" content="#fefefe" />
+  <title>Blog — TharaTech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%237c3aed'/%3E%3Cstop offset='100%25' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M16 2l3.5 10.5h11l-9 6.5 3.5 10.5-9-6.5-9 6.5 3.5-10.5-9-6.5h11z'/%3E%3Ctext x='16' y='21' text-anchor='middle' fill='white' font-size='11' font-family='system-ui,sans-serif' font-weight='700'%3ET%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="fx-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/tharatech-logo.png" alt="TharaTech" width="180" height="72" class="brand-logo" />
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+        <ul id="nav-menu" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-top">About</a>
+            <ul class="nav-dropdown" role="list">
+              <li><a href="about.html#overview">Overview &amp; background</a></li>
+              <li><a href="about.html#clients">Clients &amp; partners</a></li>
+              <li><a href="about.html#certifications">Certifications</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="services.html" class="nav-top">Services</a>
+            <ul class="nav-dropdown" role="list">
+              <li><a href="services.html#api">API ecosystem</a></li>
+              <li><a href="services.html#software">Software products</a></li>
+              <li><a href="services.html#ai-agents">AI agents</a></li>
+              <li><a href="services.html#ml">Machine learning</a></li>
+              <li><a href="services.html#blockchain">Blockchain</a></li>
+              <li><a href="services.html#quantum">Quantum readiness</a></li>
+              <li><a href="services.html#cyber">Cybersecurity</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="products.html" class="nav-top">Products</a>
+            <ul class="nav-dropdown" role="list">
+              <li><a href="products.html#catalog">Solutions catalog</a></li>
+              <li><a href="products.html#faq">FAQ</a></li>
+              <li><a href="contact.html#quote">Request quote</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="engagements.html" class="nav-top">Engagements</a>
+            <ul class="nav-dropdown" role="list">
+              <li><a href="engagements.html#enterprise">Enterprise delivery</a></li>
+              <li><a href="engagements.html#innovation">Co-innovation</a></li>
+              <li><a href="engagements.html#regulated">Regulated industries</a></li>
+            </ul>
+          </li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="blog.html" aria-current="page">Blog</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-main">
+    <div class="page-hero wrap">
+      <p class="eyebrow">Blog</p>
+      <h1>Engineering notes you can use</h1>
+      <p class="lead">Deep dives on APIs, AI systems, machine learning, and security—patterns, experiments, and checklists for teams who ship.</p>
+    </div>
+
+    <section class="section" style="padding-top: 0">
+      <div class="wrap card-grid">
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/chip-hardware.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2026-04-18">April 2026</time>
+            <h3>Quantum, blockchain, and multimodal interaction—one engineering lens</h3>
+            <p><strong>Quantum</strong> shifts the threat model for long-lived secrets: inventory classical algorithms, plan hybrid TLS and signing stacks, and rehearse rotation without surprise outages. <strong>Blockchain</strong> belongs where tamper-evidence and shared state matter—provenance, settlement, or cross-party audit—not as a default database. <strong>Multimodal</strong> interfaces (speech, vision, documents) demand the same rigor as APIs: consent boundaries, redaction in context windows, and evaluation that treats each modality as a first-class input surface.</p>
+            <span class="blog-card-links">
+              <a class="read" href="services.html#blockchain">Blockchain</a>
+              <a class="read" href="services.html#quantum">Quantum readiness</a>
+            </span>
+          </div>
+        </article>
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/hero-code.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2026-03-10">March 2026</time>
+            <h3>Designing API deprecation windows that teams actually follow</h3>
+            <p>Pair technical notices with organizational comms so consumers migrate before flags flip—and quantify remaining risk with traffic and error budgets.</p>
+            <a class="read" href="services.html#api">API ecosystem</a>
+          </div>
+        </article>
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/ai-neural.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2026-02-28">February 2026</time>
+            <h3>Evaluation harnesses for agent tools</h3>
+            <p>Golden tasks, adversarial probes, and production sampling for agent workflows—without drowning in dashboards nobody opens.</p>
+            <a class="read" href="services.html#ai-agents">AI agents</a>
+          </div>
+        </article>
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/security-lock.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2026-02-14">February 2026</time>
+            <h3>Threat modeling when your “data plane” is partly a model</h3>
+            <p>Extend STRIDE-style thinking to retrieval pipelines, fine-tuning workflows, and prompt-injection surfaces that behave like slow API abuse.</p>
+            <a class="read" href="services.html#cyber">Cybersecurity</a>
+          </div>
+        </article>
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/data-center.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2026-01-22">January 2026</time>
+            <h3>Digital twins for API traffic: shadow canaries before you cut over</h3>
+            <p>Replay production shapes against new gateways and schemas to catch compatibility cliffs before customers do—especially during zero-downtime migrations.</p>
+            <a class="read" href="services.html#api">API ecosystem</a>
+          </div>
+        </article>
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/abstract-network.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2026-01-08">January 2026</time>
+            <h3>Federated learning without federated chaos</h3>
+            <p>Contracts for local gradients: who owns aggregation, how drift is detected across silos, and how to prove compliance when data never centralizes.</p>
+            <a class="read" href="services.html#ml">Machine learning</a>
+          </div>
+        </article>
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/cloud-architecture.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2025-12-12">December 2025</time>
+            <h3>Data mesh meets agent mesh</h3>
+            <p>Ownership boundaries when autonomous tools read domain datasets: policy, lineage, and human override paths that scale past the pilot team.</p>
+            <a class="read" href="services.html#software">Software products</a>
+          </div>
+        </article>
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/chip-hardware.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2025-11-30">November 2025</time>
+            <h3>Post-quantum prep for service meshes</h3>
+            <p>Prioritize certificate lifecycles, algorithm agility in sidecars, and blast-radius tests so cryptography upgrades do not become emergency Friday deploys.</p>
+            <a class="read" href="services.html#cyber">Cybersecurity</a>
+          </div>
+        </article>
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/team-collab.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2025-11-18">November 2025</time>
+            <h3>Intent-based UX for internal platforms</h3>
+            <p>Reduce ticket entropy by encoding common intents as guided flows—without turning every request into a twelve-field form nobody finishes.</p>
+            <a class="read" href="services.html#software">Software products</a>
+          </div>
+        </article>
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/ai-neural.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2025-11-04">November 2025</time>
+            <h3>Streaming feature pipelines under strict residency</h3>
+            <p>Partition-aware joins, encrypted checkpoints, and replay strategies when features must never leave a jurisdiction—even during incident response.</p>
+            <a class="read" href="services.html#ml">Machine learning</a>
+          </div>
+        </article>
+        <article class="news-card blog-card">
+          <img class="blog-card-thumb" src="assets/photos/security-lock.jpg" alt="" width="800" height="450" loading="lazy" />
+          <div class="blog-card-body">
+            <time datetime="2025-10-21">October 2025</time>
+            <h3>Zero-trust for model endpoints</h3>
+            <p>Continuous verification for inference callers: workload identity, short-lived tokens, and anomaly signals when prompts look more like probing than usage.</p>
+            <a class="read" href="services.html#cyber">Cybersecurity</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <img src="assets/tharatech-logo.png" alt="" width="140" height="56" class="footer-logo" />
+        <p class="footer-tag">Innovative technology solutions · Est. 2015</p>
+        <p class="footer-address">2319 Carnegie Lane<br />Redondo Beach, CA 90278</p>
+      </div>
+      <div>
+        <p class="footer-heading">Company</p>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="engagements.html">Engagements</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Resources</p>
+        <ul class="footer-links">
+          <li><a href="news.html">News</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="products.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Connect</p>
+        <ul class="footer-links">
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="tel:+12135149995">(213) 514-9995</a></li>
+          <li><a href="mailto:contact@thara-tech.com">contact@thara-tech.com</a></li>
+          <li><a href="index.html#our-story">Our story</a></li>
+          <li><a href="index.html#security">Security</a></li>
+        </ul>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> TharaTech. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

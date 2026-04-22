@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="TharaTech — API ecosystems, software products, AI agents, machine learning, blockchain, quantum readiness, and cybersecurity. Innovative technology solutions since 2015." />
+  <meta name="theme-color" content="#fefefe" />
+  <title>TharaTech — Innovative Technology Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%237c3aed'/%3E%3Cstop offset='100%25' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M16 2l3.5 10.5h11l-9 6.5 3.5 10.5-9-6.5-9 6.5 3.5-10.5-9-6.5h11z'/%3E%3Ctext x='16' y='21' text-anchor='middle' fill='white' font-size='11' font-family='system-ui,sans-serif' font-weight='700'%3ET%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="fx-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" id="top">
+        <img src="assets/tharatech-logo.png" alt="TharaTech" width="180" height="72" class="brand-logo" />
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+        <ul id="nav-menu" class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-top">About</a>
+            <ul class="nav-dropdown" role="list">
+              <li><a href="about.html#overview">Overview &amp; background</a></li>
+              <li><a href="about.html#clients">Clients &amp; partners</a></li>
+              <li><a href="about.html#certifications">Certifications</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="services.html" class="nav-top">Services</a>
+            <ul class="nav-dropdown" role="list">
+              <li><a href="services.html#api">API ecosystem</a></li>
+              <li><a href="services.html#software">Software products</a></li>
+              <li><a href="services.html#ai-agents">AI agents</a></li>
+              <li><a href="services.html#ml">Machine learning</a></li>
+              <li><a href="services.html#blockchain">Blockchain</a></li>
+              <li><a href="services.html#quantum">Quantum readiness</a></li>
+              <li><a href="services.html#cyber">Cybersecurity</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="products.html" class="nav-top">Products</a>
+            <ul class="nav-dropdown" role="list">
+              <li><a href="products.html#catalog">Solutions catalog</a></li>
+              <li><a href="products.html#faq">FAQ</a></li>
+              <li><a href="contact.html#quote">Request quote</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="engagements.html" class="nav-top">Engagements</a>
+            <ul class="nav-dropdown" role="list">
+              <li><a href="engagements.html#enterprise">Enterprise delivery</a></li>
+              <li><a href="engagements.html#innovation">Co-innovation</a></li>
+              <li><a href="engagements.html#regulated">Regulated industries</a></li>
+            </ul>
+          </li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">TharaTech.com · Est. 2015</p>
+          <h1 class="hero-title reveal">
+            Continuity over theatre. <span class="gradient-text">Systems</span> your next team can <span class="gradient-text">inherit</span>—not only celebrate at launch.
+          </h1>
+          <p class="hero-lead reveal">
+            We sit with the people who answer for outcomes—product, security, data, and ops in the same conversation. Since <strong>2015</strong> that has meant APIs and software that still read cleanly after traffic spikes, AI and ML introduced with governance you can show an auditor, and blockchain or post-quantum work treated like any other serious change: designed, tested, documented, and owned by engineers who stay through the unglamorous weeks after go-live.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="contact.html#quote">Plan a build</a>
+            <a class="btn btn-ghost" href="services.html">Explore services</a>
+          </div>
+          <dl class="hero-metrics reveal" aria-label="Company highlights">
+            <div><dt>Founded</dt><dd>2015</dd></div>
+            <div><dt>Practices</dt><dd>7 areas, one culture</dd></div>
+            <div><dt>Ship model</dt><dd>Own, extend, operate</dd></div>
+          </dl>
+        </div>
+        <div class="hero-panel reveal" role="presentation">
+          <div class="glass panel-rail">
+            <span class="rail-label">What “inherit” actually means here</span>
+            <ul class="rail-list">
+              <li><span class="dot ok"></span> Runbooks and diagrams that match what is really deployed</li>
+              <li><span class="dot ok"></span> Names on the line for integrations, not anonymous “platform” mailboxes</li>
+              <li><span class="dot ok"></span> Model and agent behavior you can replay, question, and revise without shame</li>
+              <li><span class="dot pulse"></span> Security decisions recorded where engineers already work—not only in PDFs</li>
+            </ul>
+            <div class="panel-footer">
+              <span class="mono">Launches end; ownership does not. We plan for the Tuesday after the party.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visual-strip" aria-label="Featured imagery">
+      <img class="visual-strip-img" src="assets/photos/abstract-network.jpg" alt="Abstract visualization of interconnected systems and global data flow" width="1600" height="640" decoding="async" />
+    </section>
+
+    <section class="section trust" aria-labelledby="trust-title">
+      <div class="wrap">
+        <h2 id="trust-title" class="sr-only">How we work</h2>
+        <ul class="trust-strip">
+          <li class="trust-item reveal">
+            <span class="trust-icon" aria-hidden="true"><img src="assets/icons/consulting.svg" width="44" height="44" alt="" /></span>
+            <span>Design systems that compose: contracts first, integrations second.</span>
+          </li>
+          <li class="trust-item reveal">
+            <span class="trust-icon" aria-hidden="true"><img src="assets/icons/delivery.svg" width="44" height="44" alt="" /></span>
+            <span>Measure what matters: latency, correctness, security events, model quality.</span>
+          </li>
+          <li class="trust-item reveal">
+            <span class="trust-icon" aria-hidden="true"><img src="assets/icons/shield.svg" width="44" height="44" alt="" /></span>
+            <span>Operate with clarity: runbooks, observability, and responsible AI controls.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="capabilities" class="section caps">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">Capabilities</p>
+          <h2 class="section-title">One engineering culture across APIs, products, AI, ML, chain, quantum, and security</h2>
+          <p class="section-sub">Each practice reinforces the others: APIs become the backbone, software becomes the surface, ML becomes the signal, agents become the workflow layer, blockchain and quantum shape trust horizons, and security becomes the guarantee—not a separate project.</p>
+        </header>
+        <div class="cap-grid">
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M8 36V12l16-8 16 8v24l-16 8-16-8z" stroke="currentColor" stroke-width="1.5"/><path d="M24 20v16M16 24h16" stroke="currentColor" stroke-width="1.2"/></svg>
+            </div>
+            <h3>API ecosystem</h3>
+            <p>Unified gateways, developer portals, and schema evolution strategies that keep consumers stable while producers iterate.</p>
+            <ul class="detail-list">
+              <li>Versioning, compatibility matrices, and deprecation windows with automated client notices</li>
+              <li>OAuth2/OIDC, mTLS, and fine-grained scopes mapped to business roles</li>
+              <li>Event catalogs and async patterns where synchronous REST is not enough</li>
+            </ul>
+          </article>
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="10" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><rect x="26" y="10" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><rect x="10" y="26" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><rect x="26" y="26" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3>Software products</h3>
+            <p>End-to-end product engineering: discovery, UX, services, data models, and long-term maintainability.</p>
+            <ul class="detail-list">
+              <li>Modular architectures that support independent deploys and clear ownership boundaries</li>
+              <li>Quality gates—type safety, contract tests, performance budgets, accessibility baselines</li>
+              <li>Release engineering that pairs feature velocity with operational safety</li>
+            </ul>
+          </article>
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="18" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M14 38c2-8 18-8 20 0" stroke="currentColor" stroke-width="1.5"/><path d="M30 14l6-4M18 14l-6-4" stroke="currentColor" stroke-width="1.2"/></svg>
+            </div>
+            <h3>AI agents</h3>
+            <p>Agentic systems with explicit tool policies, human-in-the-loop checkpoints, and traceable decisions.</p>
+            <ul class="detail-list">
+              <li>Planner–executor patterns with guardrails, structured outputs, and evaluation harnesses</li>
+              <li>Retrieval pipelines with provenance, freshness rules, and permission-aware context</li>
+              <li>Operational dashboards for prompts, costs, failures, and safety incidents</li>
+            </ul>
+          </article>
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M8 32c6-10 26-10 32 0" stroke="currentColor" stroke-width="1.5"/><path d="M12 24c4-6 20-6 24 0" stroke="currentColor" stroke-width="1.2"/><circle cx="24" cy="14" r="4" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3>Machine learning</h3>
+            <p>From offline experimentation to online inference: reproducible training, monitoring, and responsible deployment.</p>
+            <ul class="detail-list">
+              <li>Feature stores, data validation, and lineage to reduce silent regressions</li>
+              <li>Model cards, bias checks where applicable, and rollback strategies</li>
+              <li>Serving patterns for batch, real-time, and streaming workloads</li>
+            </ul>
+          </article>
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="20" width="32" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 26h32M16 20v12M24 20v12M32 20v12" stroke="currentColor" stroke-width="1.2"/></svg>
+            </div>
+            <h3>Blockchain</h3>
+            <p>Ledgers and contracts where provenance and multi-party audit matter—wired into gateways, identity, and runbooks instead of isolated experiments.</p>
+            <ul class="detail-list">
+              <li>Permissioned networks, anchoring, and off-chain data patterns that fit your compliance model</li>
+              <li>Contract lifecycle, custody, and operational reconciliation with the rest of your stack</li>
+            </ul>
+          </article>
+          <article class="cap-card reveal">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="3" fill="currentColor" opacity="0.35"/><circle cx="24" cy="24" r="9" stroke="currentColor" stroke-width="1.4"/><circle cx="24" cy="24" r="15" stroke="currentColor" stroke-width="1.2" opacity="0.85"/></svg>
+            </div>
+            <h3>Quantum readiness</h3>
+            <p>Inventory cryptography, plan hybrid and post-quantum transitions, and rehearse rotation so long-lived systems stay trustworthy.</p>
+            <ul class="detail-list">
+              <li>TLS, signing, and storage roadmaps with performance and interoperability gates</li>
+              <li>Threat scenarios for harvest-now–decrypt-later aligned to retention classes</li>
+            </ul>
+          </article>
+          <article class="cap-card reveal cap-wide">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M24 6l14 8v16l-14 8-14-8V14l14-8z" stroke="currentColor" stroke-width="1.5"/><path d="M24 18v12M18 24h12" stroke="currentColor" stroke-width="1.2"/></svg>
+            </div>
+            <h3>Cybersecurity</h3>
+            <p>Security architecture embedded in delivery: threat modeling, secure SDLC, and continuous verification—not checkbox audits alone.</p>
+            <ul class="detail-list cols-2">
+              <li>Zero-trust access patterns, least privilege, and privileged access workflows</li>
+              <li>Secrets management, key rotation, and encryption in transit and at rest by default</li>
+              <li>Vulnerability management, SBOM practices, and incident response readiness</li>
+              <li>Secure CI/CD: signed artifacts, policy-as-code, and environment segregation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="platform" class="section platform">
+      <div class="wrap platform-grid">
+        <div class="platform-copy reveal">
+          <p class="eyebrow">Platform thinking</p>
+          <h2 class="section-title">Products and solutions that stay coherent over years</h2>
+          <p class="section-sub">TharaTech treats every engagement as something that must survive contact with production traffic, compliance questions, and the next team that inherits the codebase.</p>
+          <ol class="numbered">
+            <li><strong>Discover the real constraints</strong>—latency budgets, data residency, integration surfaces, and risk appetite.</li>
+            <li><strong>Shape the smallest viable platform slice</strong>—something shippable that still respects the long-term architecture.</li>
+            <li><strong>Instrument early</strong>—so reliability, security, and model quality are visible from day one, not after launch.</li>
+          </ol>
+        </div>
+        <div class="platform-diagram reveal" aria-label="Conceptual architecture diagram">
+          <div class="diagram">
+            <div class="node n1">Clients &amp; partners</div>
+            <div class="edge e1"></div>
+            <div class="node n2">API layer · policies · observability</div>
+            <div class="edge e2"></div>
+            <div class="row">
+              <div class="node n3 small">Products</div>
+              <div class="node n3 small">Agents</div>
+              <div class="node n3 small">ML services</div>
+            </div>
+            <div class="edge e3"></div>
+            <div class="node n4">Data platform · governance · security controls</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="our-story" class="section story-section">
+      <div class="wrap story-layout">
+        <header class="section-head reveal">
+          <p class="eyebrow">Our story</p>
+          <h2 class="section-title">Pioneering products and solutions since 2015</h2>
+          <p class="section-sub">TharaTech was founded on a simple belief: organizations deserve technology partners who ship real products—not slideware—and who stay curious as the stack evolves.</p>
+        </header>
+        <div class="story-main reveal">
+          <p>From day one in <strong>2015</strong>, we set out to be early and serious in the spaces that now define modern digital business: <strong>API ecosystems</strong> that partners can rely on, <strong>software products</strong> people actually want to use, and delivery cultures that measure success in production metrics—not meeting minutes.</p>
+          <p>As interfaces became conversational and intelligent, we leaned into <strong>AI agents</strong> and <strong>machine learning</strong> with the same engineering discipline we brought to gateways and services: clear contracts, observable behavior, and governance that scales with adoption rather than blocking it.</p>
+          <p>As <strong>blockchain</strong> and <strong>quantum</strong> topics moved from conference decks to procurement and risk registers, we treated them the same way: integration with existing APIs and identity, operational runbooks, and roadmaps that security and finance can defend together.</p>
+          <p>None of that matters if it is not trustworthy. <strong>Cybersecurity</strong> has always been part of our product DNA—identity, data protection, secure build and release pipelines, and controls that match how systems fail in the real world.</p>
+          <p>Today, TharaTech continues to pioneer end-to-end solutions across these domains for teams who are tired of brittle integrations, opaque AI, and security bolted on at the end. If that sounds like your roadmap, we would like to help you write the next chapter.</p>
+          <p class="story-cta"><a class="btn btn-ghost" href="about.html">Read more about us</a></p>
+        </div>
+        <aside class="story-aside glass reveal" aria-label="What we stand for">
+          <h3 class="story-aside-title">What “pioneering” means here</h3>
+          <ul class="story-aside-list">
+            <li>Shipping first, narrating second—evidence in repos, APIs, and dashboards.</li>
+            <li>One thread from strategy to operations: architecture, code, ML, agents, chain, quantum posture, and security in conversation.</li>
+            <li>Long-term partnerships: we optimize for what your team can own and extend after we leave the room.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="security" class="section sec">
+      <div class="wrap sec-grid">
+        <div class="reveal">
+          <p class="eyebrow">Cybersecurity</p>
+          <h2 class="section-title">Defense-in-depth that matches how modern systems actually fail</h2>
+          <p class="section-sub">Security is treated as an engineering discipline: measurable, reviewable, and continuously tested—not a set of promises on a brochure.</p>
+          <ul class="checklist">
+            <li>Threat modeling tied to architecture decisions and data flows</li>
+            <li>Secure defaults in frameworks, infrastructure-as-code, and service templates</li>
+            <li>Detection and response hooks aligned to API abuse, agent misuse, and model anomalies</li>
+          </ul>
+        </div>
+        <div class="sec-panel glass reveal">
+          <h3 class="sec-panel-title">Assurance signals</h3>
+          <ul class="sec-list">
+            <li><span class="tag">Identity</span> Strong authentication, step-up auth, session binding</li>
+            <li><span class="tag">Data</span> Classification, minimization, retention, and access reviews</li>
+            <li><span class="tag">Build</span> Dependency scanning, provenance, signed releases</li>
+            <li><span class="tag">Runtime</span> Network segmentation, egress control, anomaly detection</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="wrap contact-inner glass reveal">
+        <div class="contact-copy">
+          <p class="eyebrow">Thara-Tech.com</p>
+          <h2 class="section-title">Tell us what you are building next</h2>
+          <p class="section-sub">Whether you are modernizing integrations, launching a product line, standing up agents with governance, hardening ML pipelines, or tightening enterprise security—bring the constraints. TharaTech ships solutions that remain understandable after the launch celebration ends.</p>
+          <p class="contact-meta">
+            <a href="mailto:contact@thara-tech.com">contact@thara-tech.com</a><br />
+            <a href="tel:+12135149995">(213) 514-9995</a><br />
+            2319 Carnegie Lane, Redondo Beach, CA 90278
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:contact@thara-tech.com">Email us</a>
+          <p class="contact-hint"><a href="contact.html">Contact page</a> for quote requests and office details.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <img src="assets/tharatech-logo.png" alt="" width="140" height="56" class="footer-logo" />
+        <p class="footer-tag">Innovative technology solutions · Est. 2015</p>
+        <p class="footer-address">2319 Carnegie Lane<br />Redondo Beach, CA 90278</p>
+      </div>
+      <div>
+        <p class="footer-heading">Company</p>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="engagements.html">Engagements</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Resources</p>
+        <ul class="footer-links">
+          <li><a href="news.html">News</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="products.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Connect</p>
+        <ul class="footer-links">
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="tel:+12135149995">(213) 514-9995</a></li>
+          <li><a href="mailto:contact@thara-tech.com">contact@thara-tech.com</a></li>
+          <li><a href="index.html#our-story">Our story</a></li>
+          <li><a href="index.html#security">Security</a></li>
+        </ul>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> TharaTech. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
